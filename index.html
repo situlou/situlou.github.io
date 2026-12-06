@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es" data-lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vigor Situ Lou: datos, BI, automatización y software</title>
+<meta name="description" content="Portafolio de Vigor Situ Lou: más de 12 años convirtiendo datos de negocio en reportes, automatizaciones y software. Proyectos en vivo desde GitHub.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vigor Situ Lou: datos, BI, automatización y software">
+<meta property="og:description" content="Más de 12 años convirtiendo datos de negocio en reportes, automatizaciones y software.">
+<meta property="og:image" content="https://avatars.githubusercontent.com/u/5166537?v=4">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0d10">
+<link rel="canonical" href="https://situlou.github.io/">
+<link rel="alternate" hreflang="es" href="https://situlou.github.io/?lang=es">
+<link rel="alternate" hreflang="en" href="https://situlou.github.io/?lang=en">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+  // language before first paint: ?lang= wins, then the saved choice, then the browser
+  (function () {
+    var q = new URLSearchParams(location.search).get('lang');
+    var saved = null; try { saved = localStorage.getItem('situlou-lang'); } catch (e) {}
+    var lang = (q === 'es' || q === 'en') ? q : (saved || ((navigator.language || 'es').toLowerCase().indexOf('es') === 0 ? 'es' : 'en'));
+    document.documentElement.lang = lang;
+    document.documentElement.dataset.lang = lang;
+    document.documentElement.classList.add('js');
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#readme" data-i18n="skip">Saltar al contenido</a>
+
+<div class="shell">
+  <header class="top">
+    <a class="brand" href="#readme" aria-label="situlou">
+      <span class="brand__mark" aria-hidden="true">&gt;_</span>
+      <span class="brand__name">situlou<span class="brand__tld">.github.io</span></span>
+    </a>
+    <div class="lang" role="group" aria-label="Idioma" data-i18n-aria="langLabel">
+      <button type="button" class="lang__btn" data-set-lang="es" aria-pressed="true" lang="es">ES</button>
+      <button type="button" class="lang__btn" data-set-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </header>
+
+  <div class="window">
+    <div class="window__bar">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <nav class="tabs" aria-label="Secciones" data-i18n-aria="navLabel">
+        <a class="tab" href="#readme" data-tab="readme">README.md</a>
+        <a class="tab" href="#projects" data-tab="projects">projects/</a>
+        <a class="tab" href="#log" data-tab="log">projects.log</a>
+        <a class="tab" href="#contact" data-tab="contact">contact.sh</a>
+      </nav>
+    </div>
+
+    <div class="window__body">
+      <aside class="explorer" aria-label="Explorador" data-i18n-aria="explorer">
+        <p class="explorer__label" data-i18n="explorer">Explorador</p>
+        <ul class="tree">
+          <li class="tree__root">▾ situlou</li>
+          <li><a class="tree__file" href="#readme" data-tab="readme">README.md</a></li>
+          <li class="tree__dir">▾ projects/</li>
+          <li><ul class="tree tree--nested" data-tree-cats></ul></li>
+          <li><a class="tree__file" href="#log" data-tab="log">projects.log</a></li>
+          <li><a class="tree__file" href="#contact" data-tab="contact">contact.sh</a></li>
+        </ul>
+        <p class="explorer__label" data-i18n="links">Enlaces</p>
+        <ul class="tree">
+          <li><a class="tree__link" href="https://github.com/situlou" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a class="tree__link" href="https://www.linkedin.com/in/situlou/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+        </ul>
+      </aside>
+
+      <main class="doc">
+        <section id="readme" class="pane" aria-labelledby="hero-h">
+          <p class="comment"># situlou / <span data-i18n="whoami">quién soy</span></p>
+          <h1 id="hero-h" class="hero">
+            <span>Vigor Situ Lou</span>
+            <span class="hero__sub">Data &amp; Technology Professional</span>
+          </h1>
+          <ul class="chips">
+            <li class="chip"><span class="dot dot--live" aria-hidden="true"></span><span data-i18n="chipOpen">Disponible para nuevos retos</span></li>
+            <li class="chip" data-i18n="chipPlace">República Dominicana</li>
+            <li class="chip" data-i18n="chipYears">12+ años de experiencia</li>
+          </ul>
+          <h2 class="prompt prompt--fn">.hello()</h2>
+          <div class="cols">
+            <div>
+              <p data-i18n="bio1">Mi carrera en tecnología comenzó desde el desarrollo de software y, con los años, me ha llevado a explorar y trabajar en diferentes áreas: ingeniería de datos, Business Intelligence, arquitectura, automatización y desarrollo de soluciones.</p>
+              <p data-i18n="bio2">Durante más de 12 años en la industria he tenido la oportunidad de asumir distintos retos, pasar de construir soluciones a diseñar arquitecturas y, posteriormente, liderar equipos responsables de convertir esas ideas en proyectos reales.</p>
+            </div>
+            <div>
+              <p data-i18n="bio3">Hoy mi mayor interés está en combinar la experiencia técnica con la gestión de personas. Me gusta trabajar con equipos que comparten conocimientos, cuestionan cómo se hacen las cosas y buscan constantemente mejorar.</p>
+              <p class="quote" data-i18n="bio4">Creo que un buen líder no es quien tiene todas las respuestas, sino quien consigue que su equipo tenga las herramientas, la confianza y las oportunidades para llegar más lejos.</p>
+            </div>
+          </div>
+          <dl class="stack">
+            <div><dt data-i18n="factData">datos y bi</dt><dd>SQL Server · SSIS · SSAS · SSRS · Power BI · Pentaho</dd></div>
+            <div><dt data-i18n="factSoft">software</dt><dd>C# · ASP.NET MVC · Node.js · Angular · React · Ionic</dd></div>
+            <div><dt data-i18n="factAi">ia y ml</dt><dd>Python · scikit-learn · Claude</dd></div>
+          </dl>
+        </section>
+
+        <section id="projects" class="pane" aria-labelledby="proj-h">
+          <h2 id="proj-h" class="prompt">$ git branch --list</h2>
+          <p class="note" data-i18n="projNote">Proyectos públicos leídos en vivo desde GitHub. Elige una categoría para filtrar la lista.</p>
+          <div class="filters" role="group" aria-label="Filtrar por categoría" data-i18n-aria="filterLabel" data-filters></div>
+          <div class="list" data-list aria-live="polite" aria-busy="true">
+            <div class="item item--ghost"></div><div class="item item--ghost"></div>
+          </div>
+        </section>
+
+        <section id="log" class="pane" aria-labelledby="log-h">
+          <h2 id="log-h" class="prompt">$ git log --projects</h2>
+          <p class="note" data-i18n="logNote">Mis productos y proyectos propios, algunos con código privado. Los nombres se muestran cuando el proyecto se publica.</p>
+          <div class="filters" role="group" aria-label="Filtrar por estado" data-i18n-aria="statusLabel" data-log-filters></div>
+          <div class="list" data-log aria-live="polite" aria-busy="true">
+            <div class="item item--ghost"></div>
+          </div>
+        </section>
+
+        <section id="contact" class="pane" aria-labelledby="contact-h">
+          <h2 id="contact-h" class="prompt">$ ./contact.sh</h2>
+          <p class="contact__h"><span data-i18n="closeH">¿Tienes un reto de datos?</span> <span class="hero__sub" data-i18n="closeSub">Hablemos.</span></p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="https://www.linkedin.com/in/situlou/" target="_blank" rel="noopener"><span data-i18n="ctaMain">Escríbeme en LinkedIn</span> →</a>
+            <a class="btn" href="https://github.com/situlou" target="_blank" rel="noopener" data-i18n="ctaGithub">Ver mi GitHub</a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="status">
+      <span class="status__l">
+        <span>⎇ main</span>
+        <span data-status-count>✓ …</span>
+        <span data-status-live></span>
+        <span data-i18n="statusOpen">● disponible</span>
+      </span>
+      <span>© <span data-year>2026</span> Vigor Situ Lou</span>
+    </footer>
+  </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>

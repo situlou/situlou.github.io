@@ -1,0 +1,15 @@
+[
+  {
+    "name": "4HOPE",
+    "hidden": false,
+    "url": "https://4hope.app/",
+    "status": "live",
+    "year": "2026",
+    "stack": [],
+    "desc": {
+      "es": "4HOPE es una empresa de gaming y tecnología fundada por personas emprendedoras de LATAM. Creamos herramientas, juegos y experiencias basadas en datos que acercan a quienes juegan y a sus comunidades.",
+      "en": "4HOPE is a gaming and technology company founded by entrepreneurs from LATAM. We build tools, games and data-driven experiences that bring players and their communities closer together."
+    },
+    "next": { "es": "", "en": "" }
+  }
+]

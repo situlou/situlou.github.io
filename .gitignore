@@ -1,0 +1,12 @@
+# Design tool working files: not part of the site
+.impeccable/
+.taste-skill/
+shots/
+PRODUCT.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
