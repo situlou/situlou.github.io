@@ -11,5 +11,18 @@
       "en": "4HOPE is a gaming and technology company founded by entrepreneurs from LATAM. We build tools, games and data-driven experiences that bring players and their communities closer together."
     },
     "next": { "es": "", "en": "" }
+  },
+  {
+    "name": "Tekspace",
+    "hidden": false,
+    "url": "https://tekspace-homepage.situlou.workers.dev/",
+    "status": "live",
+    "year": "2026",
+    "stack": [],
+    "desc": {
+      "es": "Tekspace ofrece soluciones digitales a empresas en República Dominicana: sitios web, sistemas a la medida, análisis de datos y automatizaciones que resuelven necesidades concretas de cada negocio.",
+      "en": "Tekspace delivers digital solutions for businesses in the Dominican Republic: websites, custom systems, data analytics and automations that solve each business's concrete needs."
+    },
+    "next": { "es": "", "en": "" }
   }
 ]
